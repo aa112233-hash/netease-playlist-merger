@@ -1,0 +1,24 @@
+{
+  "bf": {
+    "sources": [
+      {
+        "type": "daily_recommend"
+      },
+      {
+        "type": "playlist",
+        "id": "3136952023"
+      },
+      {
+        "type": "playlist",
+        "id": "8402996200"
+      },
+      {
+        "type": "djradio",
+        "id": "1231388827"
+      }
+    ],
+    "created_at": "2026-06-05 20:13",
+    "description": "",
+    "updated_at": "2026-06-05 20:49"
+  }
+}
